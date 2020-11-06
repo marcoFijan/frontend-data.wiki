@@ -37,7 +37,14 @@ Hier houd ik kort een klein logboekje bij met wat ik elke dag gedaan heb.
 * Nieuwe data gebruikt: Grote RDW combinatie data
 * Data gefiltered op benodigde kolommen en opgeslagen in nieuwe array
 * Undefined waardes uit capacity en location data gefiltered
-* BUG: er wordt maar 90 van de 1000 garages gezet in de nieuwe gefilterde array
+* BUG: er wordt maar 90 van de 1000 garages gezet in de nieuwe gefilterde array > domme ik las de verkeerde console.log
+* Opsomming uitgerekend van de capacity per provincie
+* Opsomming uitgerekend van de capacity voor mensen  met een lichamelijke handicap per provincie
+* Array gemaakt met provincies om bovenstaande functies in een map-loop uit te voeren 
+* Array opgeslagen met benodigde gegevens
+* Array ingeladen in d3
+* Staafdiagram gevisualiseerd
+* Readme geschreven
 
 
 
