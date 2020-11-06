@@ -16,4 +16,28 @@ Hier houd ik kort een klein logboekje bij met wat ik elke dag gedaan heb.
 * Code herschreven om met 2 losse RWD datasets te gaan werken 
 * Simpele chart gemaakt van RDWData maar nog zonder tekst en lijnen
 
+### Woensdag 04-11-2020
+* [Data Visualization with D3.js - Full Tutorial Course](https://www.youtube.com/watch?v=_8V5o2UHG0E&feature=emb_rel_end) opnieuw en verder gekeken tot en met: 'making a bar chart' en dit nabootsen in mijn chart
+* Mijn chart gedraaid zodat het een staande staafdiagram is
+* Betere styling toegepast op de grafiek
+* Nieuwe schetsen gemaakt
+* Presentatie gemaakt voor de volkskrant
+
+
+### Donderdag 05-11-2020
+* Gespeeld met ticks maar nog niet werkend
+* Max functie gefixed in chart
+* barchart en de y-as eindelijk goed gespiegeld
+* Presentatie gegeven naar de volkskrant
+* * FEEDBACK: Parkeerplaatsvisualisatie is het leukst, Noteren hoeveel parkeerplaatsen er nodig zijn in verhouding met aantal invalide per plaats
+* D3 tips & tricks geupdate
+
+### Vrijdag 06-11-2020
+* Ticks werkend gekregen; moeten worden gedefineerd voordat je de axis called
+* Nieuwe data gebruikt: Grote RDW combinatie data
+* Data gefiltered op benodigde kolommen en opgeslagen in nieuwe array
+* Undefined waardes uit capacity en location data gefiltered
+* BUG: er wordt maar 90 van de 1000 garages gezet in de nieuwe gefilterde array
+
+
 
