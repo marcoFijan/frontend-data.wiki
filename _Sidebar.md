@@ -1,5 +1,4 @@
-## General
-* [Home](https://github.com/marcoFijan/frontend-data/wiki)
+## [Home](https://github.com/marcoFijan/frontend-data/wiki)
 
 ## Functional Programming
 ### Kennis opdoen
@@ -21,8 +20,8 @@
 ## Frontend-data
 ### D3
 * [D3 CheatSheet](https://github.com/marcoFijan/frontend-data/wiki/D3-Tips-&-Tricks)
-* [D3 Basics visualiseren](https://github.com/marcoFijan/frontend-data/wiki/D3-Basics-Visualiseren)
-* [D3 Update pattern]
 
 ### Proces
 * [Dagboek](https://github.com/marcoFijan/frontend-data/wiki/Dagboek)
+* [D3 Basics visualiseren](https://github.com/marcoFijan/frontend-data/wiki/D3-Basics-Visualiseren)
+* [D3 Update pattern]
