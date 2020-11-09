@@ -16,7 +16,7 @@
 ### Coding
 * [Enquete data opschonen](https://github.com/marcoFijan/functional-programming/tree/master/EnqueteData)
 * [RDWData manipuleren](https://github.com/marcoFijan/functional-programming/tree/master/RDWData)
-
+***
 ## Frontend-data
 ### D3
 * [D3 CheatSheet](https://github.com/marcoFijan/frontend-data/wiki/D3-Tips-&-Tricks)
