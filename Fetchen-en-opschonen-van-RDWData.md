@@ -1,16 +1,34 @@
 ## Onderzoek van de data
 Voor mijn concept had ik 3 hoofd elementen nodig. Ik moest per parkeergarage weten wat de **capaciteit** was, of deze parkeergarage **toegankelijk** was en **waar** deze parkeergarage was. 
 
-Voor de capaciteit en toegankelijkheid kon ik makkelijk de [RDW Dataset: Specificaties Parkeergebied](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s/data) gebruiken. Hier zat 'capacity' en 'disabledAccess'. Alleen het koppelen met een locatie was een probleem. 
+Voor de capaciteit en toegankelijkheid kon ik makkelijk de [RDW Dataset: Specificaties Parkeergebied](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s/data) gebruiken. Hier zat _capacity_ en _disabledAccess_. Alleen het koppelen met een locatie was een probleem. 
 
-In elke dataset zat een algemene 'identifier'-kolom. Deze heette areaManagerId en areaId. Met deze kolommen kon je andere datasets met elkaar linken. Het probleem was alleen dat niet elke dataset dezelfde areaManagerId en areaId. Wanneer ik deze dataset dus zou linken met een andere dataset die ook areaManagerId en areaId had én ook de locatie had, zou ik niet alles kunnen linken en zou er data ongebruikt blijven. Hierdoor hield ik uiteindelijk weinig data over die ik kon gebruiken. 
+In elke dataset zat een algemene 'identifier'-kolom. Deze heette _areaManagerId_ en _areaId_. Met deze kolommen kon je andere datasets met elkaar linken. Het probleem was alleen dat niet elke dataset dezelfde areaManagerId en areaId. Wanneer ik deze dataset dus zou linken met een andere dataset die ook areaManagerId en areaId had én ook de locatie had, zou ik niet alles kunnen linken en zou er data ongebruikt blijven. Hierdoor hield ik uiteindelijk weinig data over die ik kon gebruiken. 
 
-Er was gelukkig nog een andere manier. Er was ook een API beschikbaar die alle parkeergarages had. Al die parkeergarages had dan weer een link met daarin alle specifieke data over die ene parkeergarage. Dat zag er zo uit:
+Er was gelukkig nog een andere manier. Er was ook een API beschikbaar die alle parkeergarages had. Al die parkeergarages hadden dan weer een link, _staticDataUrl_, met daarin alle specifieke data over die parkeergarage. Dat zag er zo uit:
+```javascript
+{
+  "ParkingFacilities": [
+    {
+      "name": "P+R Station Appingedam (Appingedam)",
+      "identifier": "fc749565-1fe9-42f0-920a-3b4e718d62f9",
+      "staticDataUrl": "https://npropendata.rdw.nl//parkingdata/v2/static/fc749565-1fe9-42f0-920a-3b4e718d62f9",
+      "limitedAccess": false,
+      "staticDataLastUpdated": 1601717435
+    }
+  ]
+}
+
+```
+
 [![afbeelding.png](https://i.postimg.cc/VN5nGNKn/afbeelding.png)](https://postimg.cc/WDLdtsL1)
 
 Wanneer je naar die staticDataUrl ging, kreeg je iets wat leek op dit:
+
 [![afbeelding.png](https://i.postimg.cc/VN5nGNKn/afbeelding.png)](https://postimg.cc/WDLdtsL1)
+
 Hier zat alle data die ik nodig had voor mijn concept. Om deze hele lap data makkelijk te kunnen gebruiken, wilde ik dit omzetten naar iets zoals dit:
+
 [![afbeelding.png](https://i.postimg.cc/1zZctSBq/afbeelding.png)](https://postimg.cc/dh4THzzs)
 
 ## Ophalen van de data
