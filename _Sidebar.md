@@ -36,4 +36,3 @@
 
 ### Deploy 
 * [D3 Stacked Bar Chart](https://marcofijan.github.io/frontend-data/)
-* [Enquete Cleaning](https://marcofijan.github.io/functional-programming/)
