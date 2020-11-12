@@ -19,7 +19,6 @@
 * [D3 CheatSheet](https://github.com/marcoFijan/frontend-data/wiki/D3-Tips-&-Tricks)
 
 ### Proces
-* [Dagboek](https://github.com/marcoFijan/frontend-data/wiki/Dagboek)
 * [Data ophalen](https://github.com/marcoFijan/frontend-data/wiki/Fetchen-en-opschonen-van-RDWData)
 * [Data opschonen](https://github.com/marcoFijan/frontend-data/wiki/Opschonen-en-opslaan-van-de-RDWData)
 * [D3 Basics visualiseren](https://github.com/marcoFijan/frontend-data/wiki/D3-Basics-Visualiseren)
