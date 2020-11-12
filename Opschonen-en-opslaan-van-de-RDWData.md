@@ -52,9 +52,7 @@ Die array gebruik ik om alle data op te slaan in een aparte array's per provinci
 ```javascript
 const parkingOverviewRequest = d3.json(parkingSpecsURL)
   .then(parkingOverview => {
-    console.log(parkingOverview.filter(garage => garage.disabledAccess === true))
     const parkingOverviewFiltered = filterUnknown(parkingOverview)
-    console.log(parkingOverviewFiltered)
     const capacityPerLocationCollection = provinces.map(province => {
       const capacityPerLocation = getCapacityPerLocation(parkingOverviewFiltered, province)
       console.log('location', capacityPerLocation)
@@ -74,14 +72,14 @@ const parkingOverviewRequest = d3.json(parkingSpecsURL)
         percentageNotAvailible: (100 - percentageDisabledCapacity)
       }
     })
-    console.log(capacityPerLocationCollection)
     data = capacityPerLocationCollection
-    filteredData = data
     createDiagram()
   })
 ```
 Ik maak eerst allerlei variablen waarin ik functies chain om de resultaten te berekenen. Die functies gebruiken voornamelijk allerlei higher order functions zoals map, filter en reduce. Mocht u precies willen zien hoe ik dat heb gedaan kunt u dat bekijken [in mijn repository](https://github.com/marcoFijan/frontend-data/blob/50e54d0540079f5810eecaee5be0218987191a9f/Frontend-Data/index.js#L29-L57)
 Vervolgens maak ik een object aan waar ik verschillende berekende gegevens in opsla. 
+
+Wanneer het object volledig is gedefinieerd, sla ik het object op in de algemene data variable en voer ik de functie uit om de diagram te gaan visualiseren
 
 
 
