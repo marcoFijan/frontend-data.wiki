@@ -9,7 +9,7 @@
 ### Oriënteren en onderzoek
 * [Briefing](https://github.com/marcoFijan/frontend-data/wiki/Briefing)
 * [Onderzoek beschikbare data](https://github.com/marcoFijan/frontend-data/wiki/Onderzoek-beschikbare-data-in-datasets)
-* [Opschonen van data](https://github.com/marcoFijan/frontend-data/wiki/Opschonen-van-Data)
+* [Opschonen van data](https://github.com/marcoFijan/frontend-data/wiki/Opschonen-van-Enquete-Data)
 * [Hoofdvraag en deelvragen](https://github.com/marcoFijan/frontend-data/wiki/Hoofdvraag-en-onderzoeksvragen)
 * [Schetsen hoofdvraag](https://github.com/marcoFijan/frontend-data/wiki/Schetsen-van-mogelijke-visualisaties)
 
