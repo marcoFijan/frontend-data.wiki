@@ -13,9 +13,6 @@
 * [Hoofdvraag en deelvragen](https://github.com/marcoFijan/frontend-data/wiki/Hoofdvraag-en-onderzoeksvragen)
 * [Schetsen hoofdvraag](https://github.com/marcoFijan/frontend-data/wiki/Schetsen-van-mogelijke-visualisaties)
 
-### Coding
-* [Enquete data opschonen](https://github.com/marcoFijan/functional-programming/tree/master/EnqueteData)
-* [RDWData manipuleren](https://github.com/marcoFijan/functional-programming/tree/master/RDWData)
 ***
 ## Frontend-data
 ### D3
@@ -23,5 +20,11 @@
 
 ### Proces
 * [Dagboek](https://github.com/marcoFijan/frontend-data/wiki/Dagboek)
+* [Data ophalen](https://github.com/marcoFijan/frontend-data/wiki/Ophalen-van-Data)
 * [D3 Basics visualiseren](https://github.com/marcoFijan/frontend-data/wiki/D3-Basics-Visualiseren)
-* [D3 Update pattern]
+* [D3 Update pattern](https://github.com/marcoFijan/frontend-data/wiki/Link-not-found)
+
+## Coding
+* [Enquete data opschonen](https://github.com/marcoFijan/functional-programming/tree/master/EnqueteData)
+* [RDWData manipuleren](https://github.com/marcoFijan/functional-programming/tree/master/RDWData)
+* [Frontend data: data ophalen, opschonen en visualiseren](https://github.com/marcoFijan/frontend-data/tree/master/Frontend-Data)
