@@ -2,8 +2,8 @@
 
 ## Functional Programming
 ### Kennis opdoen
-* [Cheatssheet Git & NPM](https://github.com/marcoFijan/frontend-data/wiki/CheatsSheet-(Git,-npm,-D3))
-* [Cheatssheet Javascript](https://github.com/marcoFijan/frontend-data/wiki/Javascript-tips)
+* [CheatsSheet Git & NPM](https://github.com/marcoFijan/frontend-data/wiki/CheatsSheet-(Git,-npm,-D3))
+* [CheatsSheet Javascript](https://github.com/marcoFijan/frontend-data/wiki/Javascript-tips)
 * [Functional Programming](https://github.com/marcoFijan/frontend-data/wiki/Functional-Programming)
 
 ### Oriënteren en onderzoek
@@ -16,7 +16,7 @@
 ***
 ## Frontend-data
 ### Kennis opdoen
-* [D3 CheatSheet](https://github.com/marcoFijan/frontend-data/wiki/D3-Tips-&-Tricks)
+* [D3 CheatsSheet](https://github.com/marcoFijan/frontend-data/wiki/D3-Tips-&-Tricks)
 
 ### Proces
 * [Data ophalen](https://github.com/marcoFijan/frontend-data/wiki/Fetchen-en-opschonen-van-RDWData)
