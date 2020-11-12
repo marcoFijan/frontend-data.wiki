@@ -43,7 +43,7 @@ Je overschrijft dus eigenlijk de data die je eerder bij een enter() hebt aangege
 
 ## Visualisatie updaten voorbeeld uit eigen code
 
-### Creëer de rectangles
+### Creëren van de rectangles
 Ik begon eerst met het creëren van de rectangles
 > NOTE: Ik maak gebruik van een stacked bar chart. De uitleg over hoe ik dit werkend heb gekregen kunt u [hier](https://github.com/marcoFijan/frontend-data/wiki/D3-Stack) vinden
 
@@ -67,8 +67,8 @@ g.selectAll('.layer').data(stackedBars)
       .attr('height', d => scaleY(d[0]) - scaleY(d[1]))
 ```
 
-### Update 
-Wanneer er op een filter wordt geklikt, moet de data getransformeerd worden en de bars opnieuw getekend. In mijn functie heb ik 2 filters. Daarom heb ik kleine functies voor het definiëren van specifieke variablen. En 1 grote algemene functie die de aangepastte variable aanpast op de DOM-elementen. 
+### Updaten van de variablen 
+Wanneer er op een filter wordt geklikt, moet de data getransformeerd worden en de bars opnieuw getekend. In mijn functie heb ik 2 filters. Daarom heb ik kleine functies voor het definiëren van specifieke variablen. En 1 grote algemene functie die de aangepastte variable toepast op de DOM-elementen. 
 
 In dit voorbeeld gebruik ik de filter _filterBigBar_ die de grootste bar van de provincies eruit haalt voor een leesbaarder visualisatie. 
 
@@ -106,6 +106,7 @@ const filterBigBar = function(){
 Hier wordt gecontroleerd of de checkbox is geactiveerd. Als deze wordt geactiveerd wordt eerst de array opgehaald zonder de province 'onbekend'. Onbekend is namelijk geen provincie. Vervolgens wordt de capaciteit van elke provincie opgevraagd en hier wordt de hoogste van bewaard. Deze 'hoogste waarde' wordt dan vervolgens gefilterd uit de array.
 Als laatste wordt deze data opgeslagen op de variable _filteredData_. Deze variable wordt dan vanaf nu gebruikt om de visualisatie te updaten. 
 
+### Updaten van de DOM-elementen
 Na het vastzetten van de variable wordt de hoofdfunctie uitgevoerd: _updateBars()_. In deze functie worden eerst de layers en bars gegevens geüpdate zodat deze gebruikt kunnen worden.  
 ```javascript
   stackedBars = stackGenerator(filteredData)
@@ -167,3 +168,4 @@ Op die manier kon ik de assen opnieuw callen, zonder deze dubbel aan te maken
   svg.select('.yAxis')
     .call(d3.axisLeft(scaleY).tickSize(-innerWidth))
 ```  
+
