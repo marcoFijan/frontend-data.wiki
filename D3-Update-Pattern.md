@@ -1,6 +1,8 @@
 Om je data dynamish te laten updaten, gebruik je de update pattern. 
 
-## Enter
+## Hoe werkt de update pattern?
+
+### Enter
 Enter gebruik je altijd wanneer je bars wilt gaan visualiseren. Enter gebruik je om nieuwe elementen weer te geven. 
 Enter wordt op de volgende manier gebruikt:
 ```javascript 
@@ -13,7 +15,7 @@ Enter wordt op de volgende manier gebruikt:
 ```
 Simpelweg gezegd zorgt enter() ervoor dat er 'genoeg' elementen gemaakt worden voor de data. Bij .selectAll('rect') selecteer je alle 'rectangles', ofwel vierkanten, vervolgens maak je een data join om de data in te laden. Enter gaat dan kijken hoeveel data-elementen er zijn en maakt dan voor al die data-elementen automatisch een DOM-element. In dit geval, een vierkant.
 
-## Exit
+### Exit
 Met exit kun je al wat meer dynamische data weergeven. Exit gebruik je zo:
 ```javascript
 svg.selectAll('.layer').data(data)
@@ -28,7 +30,7 @@ svg.selectAll('.layer').data(data)
     .remove() // Verwijder DOM-elementen die niet meer bestaan in de data
 ```
 
-## Update
+### Update
 In tegenstelling tot enter() en exit() is bij update het element zelf de update functie. Wanneer je dus selection uitvoert en vervolgens geen enter() of exit() gebruikt, ben je bezig met een update. 
 ```javascript
 svg.selectAll('.layer').data(data)
