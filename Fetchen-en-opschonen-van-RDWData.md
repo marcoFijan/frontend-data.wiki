@@ -1,3 +1,10 @@
+## Inhoud
+* [Onderzoek van de data](#onderzoek-van-de-data)
+* [Ophalen van de data #1](#ophalen-van-de-data)
+* []()
+* []()
+* []()
+
 ## Onderzoek van de data
 Voor mijn concept had ik 3 hoofd elementen nodig. Ik moest per parkeergarage weten wat de **capaciteit** was, of deze parkeergarage **toegankelijk** was en **waar** deze parkeergarage was. 
 
