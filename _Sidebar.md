@@ -26,6 +26,8 @@
 * [D3 Update pattern](https://github.com/marcoFijan/frontend-data/wiki/Link-not-found)
 * [D3 Stack](https://github.com/marcoFijan/frontend-data/wiki/Link-not-found)
 
+***
+
 ## Coding
 * [Enquete data opschonen](https://github.com/marcoFijan/functional-programming/tree/master/EnqueteData)
 * [RDWData manipuleren](https://github.com/marcoFijan/functional-programming/tree/master/RDWData)
