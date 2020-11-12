@@ -31,9 +31,11 @@ Je kunt ook css eigenschappen meegeven. Maar het liefst doe je dit in css zelf. 
 ```
 
 ### Speciale attributen
-Er zijn ook attributen die hun eigen 'naam' hebben. Hieronder een paar voorbeelden:
+Er zijn ook attributen die hun eigen 'naam' hebben omdat ze vaak voorkomen of een speciale handeling uitvoeren. Hieronder een paar voorbeelden:
 ```javascript
 .text('Een titel') // text attribute voor titels en Axis-beschrijving
+.transition().duration(500) // add a transition
+.call(d3.axisBottom(scaleX)) // 'call' the axis at the bottom add a scale and show it on screen
 ```
 
 ### Data Join
@@ -41,8 +43,9 @@ De data kan worden gevisualiseerd door datajoining te gebruiken. Hier geef aan w
 Data join bestaat uit 3 onderdelen:
 [![afbeelding.png](https://i.postimg.cc/6q3FB0WF/afbeelding.png)](https://postimg.cc/JDfpqjBQ)
 * Enter: Er zijn meer 'dataregels' dan DOM-elementen > zorg ervoor dat er genoeg DOM-elementen zijn voor alle dataregels
-* Update:
 * Exit: Er zijn meer DOM-elementen dan dat er data is, verwijder de DOM-elementen die te veel aangemaakt zijn
+* Update: Dezelfde DOM-elementen zijn aanwezig maar de waarden zijn gewijzigd > teken opnieuw deze elementen...
+
 ```javascript
 svg.selectAll("rect").data(data) //Select all rectangles, and join them with the data
   .enter().append("rect") // make for every datarow a rectangle
