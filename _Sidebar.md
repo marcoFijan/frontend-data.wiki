@@ -23,7 +23,7 @@
 * [Data ophalen](https://github.com/marcoFijan/frontend-data/wiki/Fetchen-en-opschonen-van-RDWData)
 * [Data opschonen](https://github.com/marcoFijan/frontend-data/wiki/Opschonen-en-opslaan-van-de-RDWData)
 * [D3 Basics visualiseren](https://github.com/marcoFijan/frontend-data/wiki/D3-Basics-Visualiseren)
-* [D3 Update pattern](https://github.com/marcoFijan/frontend-data/wiki/Link-not-found)
+* [D3 Update pattern](https://github.com/marcoFijan/frontend-data/wiki/D3-Update-Pattern)
 * [D3 Stack](https://github.com/marcoFijan/frontend-data/wiki/Link-not-found)
 
 ***
