@@ -30,8 +30,8 @@
 ## Coding
 
 ### Repositories
-* [Enquete data opschonen](https://github.com/marcoFijan/functional-programming/tree/master/EnqueteData)
-* [RDWData manipuleren](https://github.com/marcoFijan/functional-programming/tree/master/RDWData)
+* [Enquete data opschonen](https://github.com/marcoFijan/frontend-data/tree/master/Functional-Programming/EnqueteData)
+* [RDWData manipuleren](https://github.com/marcoFijan/frontend-data/tree/master/Functional-Programming/RDWData)
 * [Frontend data: data ophalen, opschonen en visualiseren](https://github.com/marcoFijan/frontend-data/tree/master/Frontend-Data)
 
 ### Deploy 
