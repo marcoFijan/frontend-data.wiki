@@ -565,3 +565,41 @@ Naar dit:
 },
 ```
 
+## Probleem #2 
+Doordat ik deze week weinig slaap heb kunnen krijgen en vaak tot middernacht bezig was, heb ik per ongeluk de verkeerde boolean opgehaald voor de toegankelijkheid van de parkeerplaatsen. In plaats van _disabledAccess_ had ik _limitedAccess_ opgehaald. Ik moest daarom nogmaals de data gaan fetchen van de dataset. 
+
+## Ophalen van de data #3
+Eerst herschreef ik het fetchen op de volgende manier:
+```javascript
+  const dataCollectionArray = dataCollection.map(garage => {
+    cleanLocation(garage)
+    cleanCapacity(garage)
+    return {
+      location: garage.parkingFacilityInformation.operator.postalAddress.province,
+      capacity: garage.parkingFacilityInformation.specifications[0].capacity,
+      disabledAccess: garage.parkingFacilityInformation.limitedAccess
+    }
+  })
+```
+Naar:
+```javascript
+  const dataCollectionArray = dataCollection.map(garage => {
+    return {
+      location: getLocationIfExist(garage),
+      capacity: getCapacityIfExist(garage),
+      disabledAccess: getDisabledAccessIfExist(garage)
+    }
+  })
+  return dataCollectionArray
+}
+```
+Zoals u kunt zien heb ik dit keer getters geschreven om de data op te halen. Hiervoor filterde ik de data eerst nog apart en sloeg deze op in variabelen. Nu doe ik dat ook, maar pas bij het opvragen. Naast dat dit nu beter met een functional pattern geschreven is, is dit ook veel korter en leesbaarder. 
+De return waarde van getDisabledAccesIfExist() moest ik nog wel aanpassen om de goede boolean waarde te ontvangen. 
+Ik herschreef de return van
+```javascript
+return garage.parkingFacilityInformation.limitedAccess
+```
+naar:
+```javascript
+return garage.parkingFacilityInformation.specifications[0].disabledAccess
+```
